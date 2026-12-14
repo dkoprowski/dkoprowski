@@ -27,11 +27,11 @@ Beyond technology, my interests include cooking, hiking, playing badminton, and 
 ## Latest articles on Koprowski.it blog
 
 <!-- BLOG-POST-LIST:START -->
-- [My technical writing workflow](https://www.koprowski.it/blog/technical-writing-workflow/)
-- [What are the benefits of mobile app session recording](https://www.koprowski.it/blog/mobile-app-session-recording-with-smartlook/)
-- [8 convincing reasons why Nozbe is the best GTD to do list app](https://www.koprowski.it/blog/nozbe-the-best-gtd-to-do-list-app/)
-- [Configure Android SDK for Unity](https://www.koprowski.it/blog/unity-android-config/)
-- [VS Code — the best IDE for Unity dev](https://www.koprowski.it/blog/vs-code-the-best-ide-for-unity-dev/)
+- [How to configure import alias in React Native](https://danielkoprowski.com/blog/import-alias-in-react-native-and-vscode/)
+- [Handy form validation in React Native with react-hook-form useController](https://danielkoprowski.com/blog/react-native-form-validation-with-react-hook-form-usecontroller/)
+- [Juicy list of VSCode Extensions for React Native, JavaScript and general use](https://danielkoprowski.com/blog/vscode-extensions-for-react-native-javascript/)
+- [Conditional rendering in React Native may crash your app](https://danielkoprowski.com/blog/conditional-rendering-react-native-text-crash/)
+- [Will household AI systems enslave us?](https://danielkoprowski.com/blog/household-ai-systems/)
 <!-- BLOG-POST-LIST:END -->
 
 ▶ [...see more articles](https://www.koprowski.it)
